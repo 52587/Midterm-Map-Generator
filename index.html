@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Procedural Map Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <h1>Map Gen</h1>
+            
+            <div class="control-group">
+                <label for="scale">Room Count: <span id="scaleDisplay">20</span></label>
+                <input type="range" id="scale" min="5" max="50" value="20">
+            </div>
+
+            <div class="control-group">
+                <label for="hallwayChance">Hallway Chance: <span id="hallwayDisplay">30%</span></label>
+                <input type="range" id="hallwayChance" min="0" max="100" value="30">
+            </div>
+
+            <div class="control-group">
+                <label for="theme">Theme (Visual)</label>
+                <select id="theme">
+                    <option value="military">Military Outpost</option>
+                    <option value="lab">Research Lab</option>
+                    <option value="ruins">Ruined Bunker</option>
+                </select>
+            </div>
+
+            <button id="generateBtn">Generate Map</button>
+            <button id="exportBtn" style="margin-top: 10px; background-color: #4b5563;">Export as PNG</button>
+            
+            <div class="info-panel">
+                <h3>Legend</h3>
+                <ul>
+                    <li><span class="color-box core"></span> Core (Start)</li>
+                    <li><span class="color-box room"></span> Room</li>
+                    <li><span class="color-box hallway"></span> Hallway</li>
+                    <li><span class="color-box objective"></span> Objective</li>
+                    <li><span class="color-box door"></span> Door</li>
+                </ul>
+                <div id="status-msg">Ready</div>
+            </div>
+        </aside>
+        
+        <main class="viewport">
+            <canvas id="mapCanvas"></canvas>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
