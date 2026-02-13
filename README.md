@@ -4,9 +4,7 @@ A browser-based tool that generates top-down sci-fi style dungeon maps. Each gen
 
 ## Play Online
 
-Live demo: **(add your GitHub Pages URL here after publishing)**
-
-Example format: `https://YOUR_USERNAME.github.io/YOUR_REPO_NAME/`
+Live demo: https://52587.github.io/Map-Generator/
 
 ## What This Tool Generates
 
@@ -103,7 +101,7 @@ If you later add an image proof, place it in `screenshots/` and record the filen
 4. Save and wait for deployment.
 5. Copy the generated URL into the **Play Online** section above.
 
-Current status: **pending repository publish + Pages URL**.
+Current status: **live** at https://52587.github.io/Map-Generator/
 
 ## Project Files
 
